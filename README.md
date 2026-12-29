@@ -39,7 +39,7 @@ Scored every customer on **Recency** (days since last purchase), **Frequency** (
 ### Layer 3: Cohort Retention Analysis
 Grouped customers by their first-purchase month and tracked what percentage returned each subsequent month.
 
-![Cohort Retention Heatmap](visualizations/cohort_retention_heatmap.png)
+
 
 **Key insight:** Average Month-1 retention is only **47%** — more than half of new customers never come back. The Dec 2010 cohort retains at 60% (best), while Nov 2011 drops to 22% (worst). Investigating what drove the Dec cohort's stickiness could unlock retention gains across all cohorts.
 
@@ -49,7 +49,7 @@ Split total revenue into new vs. returning customer contributions:
 - **Returning customers: 77% of revenue** (£8.4M)
 - **New customers: 23% of revenue** (£2.5M)
 
-![Revenue Decomposition](visualizations/revenue_decomposition.png)
+
 
 **Key insight:** Growth is overwhelmingly driven by existing customers spending more, not by new customer acquisition. Retention is the growth lever, not acquisition.
 
@@ -60,7 +60,7 @@ Flagged customers who bought 3+ times historically but have been inactive for 60
 - **63 high-value at-risk** (top 20% by spend, avg £2,705 lifetime) — priority for re-engagement
 - Most at-risk customers fall in the "At Risk" and "Needs Attention" RFM segments
 
-![Churn Risk](visualizations/churn_risk.png)
+
 
 ---
 
